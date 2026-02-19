@@ -14,16 +14,41 @@ This project was inspired by [Image-Captioning-and-Hashtag-Generator](https://gi
 
 ## Installation
 
+### Quick Setup (Recommended)
+
 1. Clone the repository:
 ```bash
 git clone https://github.com/MadsRF7/AI_Image_CaptionTest.git
 cd AI_Image_CaptionTest
 ```
 
-2. Install the required dependencies:
+2. Run the setup script:
+```bash
+python setup.py
+```
+
+The setup script will:
+- Check your Python version
+- Install all dependencies
+- Verify the installation
+- Check GPU availability
+- Optionally download the AI model (~1GB)
+
+### Manual Installation
+
+If you prefer manual installation:
+
+1. Clone the repository
+2. Install dependencies:
 ```bash
 pip install -r requirements.txt
 ```
+
+The required packages are:
+- transformers (Hugging Face)
+- torch (PyTorch)
+- Pillow (PIL)
+- numpy
 
 ## Usage
 
