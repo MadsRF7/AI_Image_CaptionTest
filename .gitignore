@@ -205,3 +205,19 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# Hugging Face and PyTorch model cache
+.cache/
+huggingface/
+transformers_cache/
+torch/
+
+# Test outputs and sample images
+test_sample.jpg
+captions_output.txt
+results.txt
+quickstart.py
+
+# User images directory (optional)
+images/
+samples/
